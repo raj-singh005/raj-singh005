@@ -8,10 +8,7 @@ I’m interested in what happens between a raw file and a reliable report. My pr
 
 | Project | Engineering question |
 |---|---|
-| [Grid carbon intensity](https://github.com/raj-singh005/grid-carbon-etl) | How do you measure forecast accuracy when actuals arrive late? |
-| [Retail warehouse](https://github.com/raj-singh005/Portfolio/tree/main/sql-data-warehouse) | How can a failed data refresh leave the last good report intact? |
-| [Vehicle telemetry pipeline](https://github.com/raj-singh005/Portfolio/tree/main/automotive-data-pipeline) | How do you replay a batch without counting events twice? |
-| [Hadoop Streaming](https://github.com/raj-singh005/Portfolio/tree/main/distributed-hadoop-cluster) | How do you check a distributed count against a known result? |
-| [Sales processing](https://github.com/raj-singh005/sales-analytics-dashboard) | How do 9,994 order lines translate into 5,009 distinct orders? |
+| [F1 race replay](https://github.com/raj-singh005/f1-telemetry-pipeline) | Can a race be replayed twice without counting a lap twice? Kafka, Spark, PostgreSQL and dbt. |
+| [AWS energy data lake](https://github.com/raj-singh005/aws-energy-lake) | How do late readings change daily reports? Python, Parquet, S3, Glue and Athena with simulated AWS tests. |
 
 [All projects](https://github.com/raj-singh005/Portfolio) · [LinkedIn](https://www.linkedin.com/in/rajvir-singh-51845a333/)
